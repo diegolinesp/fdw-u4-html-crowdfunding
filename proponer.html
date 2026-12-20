@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="imagenes/favicon.png">
+    <title>Propón un proyecto | Purple Sector Racing</title>
+    <meta name="description" content="¿Tienes una idea o un reto para Purple Sector Racing? Envíanos tu propuesta y la estudiaremos con el equipo.">
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="imagenes/logo-claro.png" alt="Purple Sector Racing" width="540" height="190">
+        </a>
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">Inicio</a>
+                </li>
+                <li>
+                    <a href="equipo.html">El equipo</a>
+                </li>
+                <li>
+                    <a href="colaborar.html">¡Colabora!</a>
+                </li>
+                <li>
+                    <a href="proponer.html" aria-current="page">Propón un proyecto</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Propón un proyecto</h1>
+        <section id="propuesta">
+            <h2>Cuéntanos tu idea</h2>
+            <p>¿Se te ocurre una mejora para el coche, un reto o una colaboración? Escríbenos.</p>
+            <form>
+                <p>
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </p>
+                <p>
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="tipo">Tipo de propuesta</label>
+                    <select id="tipo" name="tipo" required>
+                        <option value="">Elige una opción</option>
+                        <option value="mejora">Mejora técnica</option>
+                        <option value="reto">Reto para el equipo</option>
+                        <option value="colaboracion">Colaboración o patrocinio</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="descripcion">Descripción</label>
+                    <textarea id="descripcion" name="descripcion" rows="5" minlength="20" maxlength="500" required></textarea>
+                </p>
+                <button type="submit">Enviar propuesta</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <address>
+            <p>Purple Sector Racing · Equipo universitario de Formula Student</p>
+            <p><a href="mailto:contacto@purplesectorracing.es">contacto@purplesectorracing.es</a></p>
+        </address>
+        <ul>
+            <li><a href="https://www.instagram.com/">Instagram</a></li>
+            <li><a href="https://www.youtube.com/">YouTube</a></li>
+            <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+        </ul>
+        <p><small>© 2026 Purple Sector Racing. Proyecto académico sin fines comerciales.</small></p>
+    </footer>
+</body>
+</html>

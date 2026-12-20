@@ -31,19 +31,6 @@ Abre `index.html` en el navegador.
 └── imagenes/        # Logos, favicon y foto del monoplaza
 ```
 
-## Aspectos de HTML trabajados
-- **Estructura semántica**: `header`, `nav`, `main`, `section`, `article`, `aside`,
-  `footer` y `address`.
-- **Accesibilidad**: `lang="es"`, textos `alt`, `aria-current` en el menú, `label`
-  asociado a cada campo y `aria-describedby` para el texto de ayuda.
-- **Tablas**: `caption`, `thead`/`tbody`/`tfoot` y `th` con `scope`.
-- **Formularios**: `fieldset`/`legend`, tipos `email`, `tel`, `number` y `radio`,
-  `select`, `textarea` y validación nativa (`required`, `min`/`max`,
-  `minlength`/`maxlength`).
-- **Otros elementos**: `figure`/`figcaption`, `progress`, lista de definiciones (`dl`) e
-  `iframe` de YouTube.
-- **Metadatos**: `meta description`, `viewport` y favicon en cada página.
-
 ## Créditos
 - Foto del monoplaza: davidpenalvo12 / Formula Student Spain (FS Team Tallinn).
 - Vídeo: *This is Formula One* (YouTube).

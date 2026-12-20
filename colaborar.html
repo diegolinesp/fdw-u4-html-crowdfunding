@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="imagenes/favicon.png">
+    <title>Colabora | Purple Sector Racing</title>
+    <meta name="description" content="Elige tu nivel de aportación y ayuda a Purple Sector Racing a construir su monoplaza. Donaciones, recompensas y participación en premios.">
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="imagenes/logo-claro.png" alt="Purple Sector Racing" width="540" height="190">
+        </a>
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">Inicio</a>
+                </li>
+                <li>
+                    <a href="equipo.html">El equipo</a>
+                </li>
+                <li>
+                    <a href="colaborar.html" aria-current="page">¡Colabora!</a>
+                </li>
+                <li>
+                    <a href="proponer.html">Propón un proyecto</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Colabora con el equipo</h1>
+        <section id="niveles">
+            <h2>Niveles de aportación</h2>
+            <table>
+                <caption>Recompensas según tu aportación</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Nivel</th>
+                        <th scope="col">Aportación</th>
+                        <th scope="col">Recompensa</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Aficionado</th>
+                        <td>Libre</td>
+                        <td>Sin recompensa, aportación altruista</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Mecánico</th>
+                        <td>Desde 15 €</td>
+                        <td>Pegatinas y agradecimiento en la web</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Ingeniero</th>
+                        <td>Desde 50 €</td>
+                        <td>Camiseta del equipo</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Jefe de equipo</th>
+                        <td>Desde 150 €</td>
+                        <td>Tu nombre en el coche y visita al taller</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Socio de escudería</th>
+                        <td>Desde 500 €</td>
+                        <td>Parte simbólica de los premios obtenidos</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="aportar">
+            <h2>Haz tu aportación</h2>
+            <form>
+                <fieldset>
+                    <legend>Tus datos</legend>
+                    <p>
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </p>
+                    <p>
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+                    <p>
+                        <label for="telefono">Teléfono (opcional)</label>
+                        <input type="tel" id="telefono" name="telefono">
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>Elige tu nivel</legend>
+                    <p>
+                        <input type="radio" id="aficionado" name="nivel" value="aficionado" required>
+                        <label for="aficionado">Aficionado (aportación libre)</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="mecanico" name="nivel" value="mecanico">
+                        <label for="mecanico">Mecánico (desde 15 €)</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="ingeniero" name="nivel" value="ingeniero">
+                        <label for="ingeniero">Ingeniero (desde 50 €)</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="jefe" name="nivel" value="jefe">
+                        <label for="jefe">Jefe de equipo (desde 150 €)</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="socio" name="nivel" value="socio">
+                        <label for="socio">Socio de escudería (desde 500 €)</label>
+                    </p>
+                </fieldset>
+                <p>
+                    <label for="cantidad">Cantidad (€)</label>
+                    <input type="number" id="cantidad" name="cantidad" min="1" max="5000" aria-describedby="ayuda-cantidad" required>
+                </p>
+                <p id="ayuda-cantidad">La cantidad debe ser igual o superior al mínimo del nivel elegido.</p>
+                <button type="submit">Aportar</button>
+            </form>
+        </section>
+        <aside>
+            <h2>Antes de aportar</h2>
+            <p>Esta web es un proyecto académico: el formulario no realiza ningún cobro.</p>
+            <p>Consulta el <a href="index.html#presupuesto">desglose del presupuesto</a> para ver a qué se destinaría tu aportación.</p>
+        </aside>
+    </main>
+    <footer>
+        <address>
+            <p>Purple Sector Racing · Equipo universitario de Formula Student</p>
+            <p><a href="mailto:contacto@purplesectorracing.es">contacto@purplesectorracing.es</a></p>
+        </address>
+        <ul>
+            <li><a href="https://www.instagram.com/">Instagram</a></li>
+            <li><a href="https://www.youtube.com/">YouTube</a></li>
+            <li><a href="https://www.linkedin.com/">LinkedIn</a></li>
+        </ul>
+        <p><small>© 2026 Purple Sector Racing. Proyecto académico sin fines comerciales.</small></p>
+    </footer>
+</body>
+</html>
